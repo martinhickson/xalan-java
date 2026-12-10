@@ -251,7 +251,7 @@ jobs:
           MAVEN_CENTRAL_GPG_PASSPHRASE: ${{ secrets.MAVEN_CENTRAL_GPG_PASSPHRASE }}
         run: |
           export BELLSOFT_JDK8_HOME="${JAVA_HOME}"
-          mvn -B -ntp -pl serializer,xalan -DskipTests \
+          mvn -B -ntp -pl serializer,xalan -DskipTests package \
             org.apache.maven.plugins:maven-javadoc-plugin:3.6.3:jar \
             org.apache.maven.plugins:maven-source-plugin:3.3.1:jar \
             -DadditionalJOption=-Xdoclint:none \
