@@ -105,6 +105,17 @@ evaluate(new File(project.basedir, '../build-support/prepare-sources.groovy'))
       </plugin>
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-javadoc-plugin</artifactId>
+        <version>3.6.3</version>
+        <configuration>
+          <sourceFileIncludes>
+            <sourceFileInclude>org/apache/xml/serializer/**/*.java</sourceFileInclude>
+          </sourceFileIncludes>
+          <doclint>none</doclint>
+        </configuration>
+      </plugin>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-jar-plugin</artifactId>
         <version>3.4.2</version>
         <configuration>
