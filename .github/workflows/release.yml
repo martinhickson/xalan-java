@@ -368,7 +368,7 @@ jobs:
                 <plugin>
                   <groupId>org.sonatype.central</groupId>
                   <artifactId>central-publishing-maven-plugin</artifactId>
-                  <version>0.7.0</version>
+                  <version>0.12.0</version>
                   <extensions>true</extensions>
                   <configuration>
                     <publishingServerId>central</publishingServerId>
@@ -383,7 +383,7 @@ jobs:
               cd "$work"
               mvn -B -ntp package \
                 org.apache.maven.plugins:maven-gpg-plugin:3.2.7:sign \
-                org.sonatype.central:central-publishing-maven-plugin:0.7.0:publish \
+                org.sonatype.central:central-publishing-maven-plugin:0.12.0:publish \
                 -Dgpg.passphrase="${MAVEN_CENTRAL_GPG_PASSPHRASE}"
             )
             local flat
